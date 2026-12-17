@@ -5,12 +5,12 @@
 }:
 stdenv.mkDerivation rec {
   pname = "nix-reaper";
-  version = "74e8874";
+  version = "8eac673";
   src = fetchFromGitHub {
     owner = "ibuysausage";
     repo = "nix-reaper";
     rev = version;
-    sha256 = "sha256-oySDRTl/qScTe4KvLhkf3lqyrd+ljpANeeWAkK0eVRE=";
+    sha256 = "sha256-3wLZyZgIomcvw3iVfBP/ZragPXHDH1jgTegUiFE+pbg=";
   };
   buildPhase = ''
     runHook preBuild
