@@ -13,19 +13,15 @@ stdenv.mkDerivation rec {
     sha256 = "sha256-3wLZyZgIomcvw3iVfBP/ZragPXHDH1jgTegUiFE+pbg=";
   };
   buildPhase = ''
-    runHook preBuild
     $CC -O2 -Wall -o nix-reaper nix-reaper.c
-    runHook postBuild
   '';
   installPhase = ''
-    runHook preInstall
     install -Dm755 nix-reaper $out/bin/nix-reaper
-    runHook postInstall
   '';
   meta = with lib; {
     description = "Clean old Nix generations, garbage, caches and more";
     homepage = "https://github.com/ibuysausage/nix-reaper";
-    license = licenses.mit; # set to whatever the repo uses
+    license = licenses.mit;
     platforms = platforms.linux;
     mainProgram = "nix-reaper";
   };
