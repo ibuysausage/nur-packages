@@ -10,7 +10,7 @@ stdenv.mkDerivation rec {
     owner = "ibuysausage";
     repo = "snix";
     rev = version;
-    sha256 = lib.fakeHash;
+    sha256 = "sha256-JaGN1xm/vLAKcj4YDpu64V4d9imKBHJxex2hqhNDVGU=";
   };
   buildPhase = ''
     make 
